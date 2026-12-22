@@ -97,7 +97,7 @@ Fenstermanager und Compositor der KDE Plasma Workspaces.
 <td>
 <td>
 ![Foto von Martin
-Gräßlin]({filename}/files/martin-graesslin.jpg){width="150"}
+Gräßlin]({static}/files/martin-graesslin.jpg){width="150"}
 
 </td>
 </td>

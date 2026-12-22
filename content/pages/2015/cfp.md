@@ -1,6 +1,6 @@
 Title: Call for Papers
 
-![]({filename}/files/hwtk.jpg){width="200"}
+![]({static}/files/hwtk.jpg){width="200"}
 
 ### Wunschthemen suchen …
 

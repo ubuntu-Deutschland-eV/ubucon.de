@@ -88,5 +88,5 @@ Text fehlt noch.
 ### Links
 
 -   [Kubuntu-de.org](http://www.kubuntu-de.org/)
--   [Download der Präsentation]({filename}/files/kubuntu-ubucon.pdf) (pdf)
+-   [Download der Präsentation]({static}/files/kubuntu-ubucon.pdf) (pdf)
 

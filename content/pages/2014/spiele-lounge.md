@@ -1,6 +1,6 @@
 Title: Spiele-Lounge
 
-[![]({filename}/files/hibx_papoyo.jpg){width="350"}]({filename}/files/hibx_papoyo.jpg)
+[![]({static}/files/hibx_papoyo.jpg){width="350"}]({static}/files/hibx_papoyo.jpg)
 Szene aus dem Spiel Papo & Yo
 
 Gerade mal keinen Vortrag, der von Interesse ist? Lieber in der

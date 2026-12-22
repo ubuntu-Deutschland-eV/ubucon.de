@@ -98,7 +98,7 @@ Text fehlt noch.
 -   [x2go](http://www.x2go.org/)
 -   [KVM – Kernel-based Virtual Machine](http://www.linux-kvm.org/)
 -   [Download der
-    Präsentation]({filename}/files/Ubucon_2011_vfinal.pdf)
+    Präsentation]({static}/files/Ubucon_2011_vfinal.pdf)
     (pdf)
 
 

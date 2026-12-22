@@ -4,7 +4,7 @@ Das Feedback-Zeitfenster ist nun geschlossen und die Ergebnisse liegen
 vor.
 
 Download:
-[ODS-Datei]({filename}/files/Auswertung_Feedback_Ubucon_2011.ods) 
+[ODS-Datei]({static}/files/Auswertung_Feedback_Ubucon_2011.ods) 
 
 Insgesamt gab es zwar nur wenig Feedback, dieses war aber
 größtenteils positiv. Die Referenten bzw. die Ubucon-Organisation

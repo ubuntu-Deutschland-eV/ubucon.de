@@ -68,7 +68,7 @@ Power-User effizient arbeiten kann, darum geht es hier.
 
 ### Über den Referenten
 
-![Foto von Martin Wildam]({filename}/files/mwildam-launchpad-home.jpg){width="150"}
+![Foto von Martin Wildam]({static}/files/mwildam-launchpad-home.jpg){width="150"}
 
 Martin Wildam begann vor zehn Jahren seine Linuxlaufbahn. 2005 setze er
 Fedora ein und ist 2009 zu Ubuntu gekommen, welches er sowohl privat,

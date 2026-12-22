@@ -56,7 +56,7 @@ Für die Ubucon haben wir extra neue Namensschilder erstellt. Die Muster
 sehen so aus:
 
 
-[![]({filename}/files/ubucon_2013_namensschilder.png){width="300"}]({filename}/files/ubucon_2013_namensschilder.png)
+[![]({static}/files/ubucon_2013_namensschilder.png){width="300"}]({static}/files/ubucon_2013_namensschilder.png)
 
 
 Ebenfalls suchen wir derzeit eine Druckmöglichkeit für die

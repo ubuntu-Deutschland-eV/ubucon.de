@@ -90,7 +90,7 @@ Text fehlt noch.
 ### Links
 
 -   [ownCloud](http://owncloud.org/)
--   [Download der Präsentation]({filename}/files/owncloud-ubucon.pdf)
+-   [Download der Präsentation]({static}/files/owncloud-ubucon.pdf)
     (pdf)
 
 

@@ -15,4 +15,4 @@ deutschen Ubuntu-Community herunterladen. Wie dies geht, ist auf der
 
 |Poster, …|… Flyer und …| … Visitenkarten. |
 |---------|-------------|------------------|
-|[![Ubucon 2013 Poster]({filename}/files/ubucon2013_poster.jpg){height="200"}]({filename}/files/ubucon2013_poster.jpg) | [![Ubucon 2013 Flyer]({filename}/files/ubucon2013_flyer.jpg){height="200"}]({filename}/files/ubucon2013_flyer.jpg) | [![Ubucon 2013 Visitenkarten]({filename}/files/ubucon2013_visitenkarten.jpg){height="200"}]({filename}/files/ubucon2013_visitenkarten.jpg)|
+|[![Ubucon 2013 Poster]({static}/files/ubucon2013_poster.jpg){height="200"}]({static}/files/ubucon2013_poster.jpg) | [![Ubucon 2013 Flyer]({static}/files/ubucon2013_flyer.jpg){height="200"}]({static}/files/ubucon2013_flyer.jpg) | [![Ubucon 2013 Visitenkarten]({static}/files/ubucon2013_visitenkarten.jpg){height="200"}]({static}/files/ubucon2013_visitenkarten.jpg)|

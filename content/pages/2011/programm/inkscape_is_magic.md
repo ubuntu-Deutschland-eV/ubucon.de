@@ -68,7 +68,7 @@ Laptop mit Inkscape (Version 0.48)
 </td>
 </tr>
 </table>
-![Inscape ist magic]({filename}/files/ubucon-wkshop-magic.png){width="139"}
+![Inscape ist magic]({static}/files/ubucon-wkshop-magic.png){width="139"}
 
 ### Inhalt
 
@@ -80,7 +80,7 @@ Tricks und Kniffe und am Ende sollen die Teilnehmer ihr eigenes
 Zum Mitmachen benötigt man einen Laptop mit funktionsfähiger, aktueller
 Inkscape-Version (0.48).
 
-![Sirko Kemter]({filename}/files/sirko.png){width="139"}
+![Sirko Kemter]({static}/files/sirko.png){width="139"}
 
 ### Über den Referenten
 

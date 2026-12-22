@@ -6,7 +6,7 @@ mit Ubuntu Touch zu tun…
 
 ## Die Aufgabe
 
-![]({filename}/files/cat%20logo.png){width="300"}
+![]({static}/files/cat%20logo.png){width="300"}
 
 Auf einem [Cat® Phoenix Tablet PC 4](http://cat-sound.com/tablet-produkte/8-zoll-tablets/cat-phoenix)
 soll ein Ubuntu Touch installiert werden und dieses auf der Ubucon
@@ -31,6 +31,6 @@ Ubucon-Organisatoren.
 
 Cat® Phoenix Tablet PC 4:
 
-![]({filename}/files/new-highlight-02.png){width="400"}
+![]({static}/files/new-highlight-02.png){width="400"}
 
 (c) Cat® Service

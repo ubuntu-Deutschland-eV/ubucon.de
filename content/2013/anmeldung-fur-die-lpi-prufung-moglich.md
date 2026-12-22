@@ -3,7 +3,7 @@ Date: 2013-06-12 16:30
 Author: Dominik
 Slug: anmeldung-fur-die-lpi-prufung-moglich
 
-[![Linux Professional Institute]({filename}/files/LPI_logo_1_kl.jpg){width="200"}](http://www.lpice.eu/de/home.html)
+[![Linux Professional Institute]({static}/files/LPI_logo_1_kl.jpg){width="200"}](http://www.lpice.eu/de/home.html)
 
 Bereits [Ende
 April](http://ubucon.de/2013/lpi-pruefungen-auf-der-ubucon-2013) konnten

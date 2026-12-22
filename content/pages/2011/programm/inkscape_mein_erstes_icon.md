@@ -69,7 +69,7 @@ Laptop mit Inkscape (Version 0.48)
 </tr>
 </table>
 
-![Icon Workshop]({filename}/files/ubucon-wkshp-icon.png){width="139"}
+![Icon Workshop]({static}/files/ubucon-wkshp-icon.png){width="139"}
 
 ### Inhalt
 
@@ -81,7 +81,7 @@ umsetzen.
 Zum Mitmachen benötigt man einen Laptop mit funktionsfähiger, aktueller
 Inkscape-Version (0.48).
 
-![Sirko Kemter]({filename}/files/sirko.png){width="139"}
+![Sirko Kemter]({static}/files/sirko.png){width="139"}
 
 ### Über den Referenten
 

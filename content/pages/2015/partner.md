@@ -10,7 +10,7 @@ Hier gibt es Gadgets, Computer-Zubehör, nützliche Tools und mehr - aber
 auch technisches Spielzeug, geekige Deko, Bücher und eine große Auswahl
 an T-Shirts für alle Lebenslagen.
 
-[![getDigital.de]({filename}/files/getdigital.png){width="250"}](http://getdigital.de/)
+[![getDigital.de]({static}/files/getdigital.png){width="250"}](http://getdigital.de/)
 
 LPI e.V. {#lpi}
 --------
@@ -22,7 +22,7 @@ LPI umfassende, hochwertige und herstellerunabhängige
 Zertifizierungsprüfungen an.
 
 [![Linux Professional
-Institute]({filename}/files/LPI_logo_1_kl.jpg){width="250"}](http://www.lpice.eu/de/home.html)
+Institute]({static}/files/LPI_logo_1_kl.jpg){width="250"}](http://www.lpice.eu/de/home.html)
 
 mitp-Verlag {#mitp}
 -----------
@@ -38,7 +38,7 @@ Täuschung“ und „Die Kunst des Einbruchs“ von Kevin Mitnick, „Die Kunst
 des Vertrauens“ von Bruce Schneier und „Die Kunst des Human Hacking“ von
 Christopher Hadnagy, eine ganze Reihe von Büchern gewidmet.
 
-[![mitp-Verlag]({filename}/files/mitp%20_logo.jpg){width="59"}](http://www.it-fachportal.de/)
+[![mitp-Verlag]({static}/files/mitp%20_logo.jpg){width="59"}](http://www.it-fachportal.de/)
 
 O'Reilly
 --------
@@ -52,7 +52,7 @@ Konferenzen. Sein Ziel ist stets, auf ein in der Praxis tatsächlich
 vorhandenes, dringliches Informationsbedürfnis zu antworten und
 fundierte Lösungskonzepte zu bieten.
 
-[![O'Reilly]({filename}/files/oreilly_logo_4c.jpg){width="250"}](http://www.oreilly.de/)
+[![O'Reilly]({static}/files/oreilly_logo_4c.jpg){width="250"}](http://www.oreilly.de/)
 
 Rheinwerk Verlag {#galileo}
 ----------------
@@ -65,5 +65,5 @@ Mehr über das gesamte Programm des Rheinwerk Verlags erfahren Sie auf
 der [Webseite](https://www.rheinwerk-verlag.de).
 
 [![Galileo
-Computing]({filename}/files/Rheinwerk_box_RGB_300px.jpg){width="250"}](https://www.rheinwerk-verlag.de/)
+Computing]({static}/files/Rheinwerk_box_RGB_300px.jpg){width="250"}](https://www.rheinwerk-verlag.de/)
 

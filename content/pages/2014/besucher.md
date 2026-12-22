@@ -63,7 +63,7 @@ kann sich aber natürlich vor Ort noch angemeldet werden.
 Für Freitag ist ein Ritteressen auf der [Burg
 Katlenburg](http://www.katlenburg.de/) geplant, was pro Person 37,50
 Euro kostet ([Menü als
-PDF]({filename}/files/Bankettmappe_2014.pdf)). Das
+PDF]({static}/files/Bankettmappe_2014.pdf)). Das
 Gelage dauert drei bis vier Stunden und wird von einem Rahmenprogramm
 begleitet. Ob das Essen stattfindet, hängt davon ab, ob die
 **Mindestteilnehmerzahl von 20 Personen** erreicht wird. Dies muss bei
@@ -97,28 +97,28 @@ und Umgebung unterhalten zu lassen:
 
 Ein paar Fotos zum Veranstaltungsort haben wir hier hinterlegt:
 
-[![]({filename}/files/aula01.JPG){width="200"}]({filename}/files/aula01.JPG)
-[![]({filename}/files/aula02.JPG){width="200"}]({filename}/files/aula02.JPG)
-[![]({filename}/files/aula03.JPG){width="200"}]({filename}/files/aula03.JPG)
+[![]({static}/files/aula01.JPG){width="200"}]({static}/files/aula01.JPG)
+[![]({static}/files/aula02.JPG){width="200"}]({static}/files/aula02.JPG)
+[![]({static}/files/aula03.JPG){width="200"}]({static}/files/aula03.JPG)
 Aula
 
-[![]({filename}/files/burgbergschule.jpg){width="200"}]({filename}/files/burgbergschule.jpg)
+[![]({static}/files/burgbergschule.jpg){width="200"}]({static}/files/burgbergschule.jpg)
 Burgbergschule
 
-[![]({filename}/files/eingang-mit-aula.jpg){width="200"}]({filename}/files/eingang-mit-aula.jpg)
+[![]({static}/files/eingang-mit-aula.jpg){width="200"}]({static}/files/eingang-mit-aula.jpg)
 Eingang mit Aula
 
-[![]({filename}/files/gruppenraum.jpg){width="200"}]({filename}/files/gruppenraum.jpg)
+[![]({static}/files/gruppenraum.jpg){width="200"}]({static}/files/gruppenraum.jpg)
 Gruppenraum
 
-[![]({filename}/files/klassenraum01.jpg){width="200"}]({filename}/files/klassenraum01.jpg)
-[![]({filename}/files/klassenraum02.jpg){width="200"}]({filename}/files/klassenraum02.jpg)
+[![]({static}/files/klassenraum01.jpg){width="200"}]({static}/files/klassenraum01.jpg)
+[![]({static}/files/klassenraum02.jpg){width="200"}]({static}/files/klassenraum02.jpg)
 Klassenraum
 
-[![]({filename}/files/küche01.jpg){width="200"}]({filename}/files/küche01.jpg)
-[![]({filename}/files/küche02.jpg){width="200"}]({filename}/files/küche02.jpg)
+[![]({static}/files/küche01.jpg){width="200"}]({static}/files/küche01.jpg)
+[![]({static}/files/küche02.jpg){width="200"}]({static}/files/küche02.jpg)
 Küche
 
-[![]({filename}/files/musikraum01.JPG){width="200"}]({filename}/files/musikraum01.JPG)
-[![]({filename}/files/musikraum02.JPG){width="200"}]({filename}/files/musikraum02.JPG)
+[![]({static}/files/musikraum01.JPG){width="200"}]({static}/files/musikraum01.JPG)
+[![]({static}/files/musikraum02.JPG){width="200"}]({static}/files/musikraum02.JPG)
 Musikraum

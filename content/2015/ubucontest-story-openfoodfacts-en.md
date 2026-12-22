@@ -9,7 +9,7 @@ the “OpenFoodFacts” app, which provides access to
 [OpenFoodFacts](http://us.openfoodfacts.org/), a “food products database
 made by everyone, for everyone”.
 
-![]({filename}/files/openfoodfacts_1.png){height="400"}
+![]({static}/files/openfoodfacts_1.png){height="400"}
 
 The database does not only list ingredients, but many other details like
 nutritional value, packaging, a list of stores which sell the product, a

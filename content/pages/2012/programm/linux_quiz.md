@@ -83,8 +83,8 @@ Exemplar heraussuchen.
 
 ### Mit freundlicher Unterstützung von:
 
-[![]({filename}/files/galileo-press-anim.gif)](http://galileo-press.de/)
+[![]({static}/files/galileo-press-anim.gif)](http://galileo-press.de/)
 
-[![]({filename}/files/osp-logo.jpg){width="80%"}](https://www.opensourcepress.de/)
+[![]({static}/files/osp-logo.jpg){width="80%"}](https://www.opensourcepress.de/)
 
-[![]({filename}/files/logo_it-fachportal.jpg)](http://www.it-fachportal.de/)   
+[![]({static}/files/logo_it-fachportal.jpg)](http://www.it-fachportal.de/)   

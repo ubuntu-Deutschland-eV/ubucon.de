@@ -82,7 +82,7 @@ angenehmere Nutzererfahrung zu ermöglichen.
 
 -   [ulatencyd Homepage](https://github.com/poelzi/ulatencyd)
 -   [Download der
-    Präsentation]({filename}/files/ulatencyd.pdf)
+    Präsentation]({static}/files/ulatencyd.pdf)
     (pdf)
 
 

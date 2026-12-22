@@ -97,7 +97,7 @@ beim Urheberrecht.
 -   [Institut für Rechtsfragen der Freien und Open Source Software
     (ifrOSS)](http://www.ifross.org/)
 -   [Download der
-    Präsentation]({filename}/files/Open_Source_Lizenzen.pdf)
+    Präsentation]({static}/files/Open_Source_Lizenzen.pdf)
     (pdf)
 
 

@@ -84,7 +84,7 @@ freundlicherweise vom Verlag [Galileo
 Computing](http://galileocomputing.de/) zur Verfügung gestellt wurden.
 
 
-[![]({filename}/files/shell.jpg){height="120"}]({filename}/files/shell.jpg)  
+[![]({static}/files/shell.jpg){height="120"}]({static}/files/shell.jpg)  
 
 **[Shell-Programmierung – Das umfassende
 Handbuch](http://www.galileocomputing.de/katalog/buecher/titel/gp/titelID-3345)**
@@ -100,7 +100,7 @@ umfangreiche Linux-UNIX-Referenz bietet alle grundlegenden Kommandos in
 übersichtlicher Form.
 
 
-[![]({filename}/files/blender.jpg){height="120"}]({filename}/files/blender.jpg)  
+[![]({static}/files/blender.jpg){height="120"}]({static}/files/blender.jpg)  
 
 **[Blender 2.6 – Das umfassende
 Training](http://www.galileodesign.de/katalog/buecher/titel/gp/titelID-3042)**
@@ -116,7 +116,7 @@ Sebastian König zahlreiche Profi-Techniken, mit denen man einen
 3D-Charakter erstellen und animieren kann.
 
 
-[![]({filename}/files/einstieg-linux.jpg){height="120"}]({filename}/files/einstieg-linux.jpg)
+[![]({static}/files/einstieg-linux.jpg){height="120"}]({static}/files/einstieg-linux.jpg)
 
 **[Einstieg in Linux – Linux verstehen und
 einsetzen](http://www.galileocomputing.de/katalog/buecher/titel/gp/titelID-3146)**

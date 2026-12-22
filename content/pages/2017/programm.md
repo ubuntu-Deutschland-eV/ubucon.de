@@ -81,7 +81,7 @@ Einführung in die Fotobearbeitung mit Opensource Software weit über die Basics
 Git für Einsteiger {#giteinsteiger}
 ------------------
 
-![Sujeevan Vijayakumaran]({filename}/files/webform/svij_face.jpg){width="150"}
+![Sujeevan Vijayakumaran]({static}/files/webform/svij_face.jpg){width="150"}
 
 Kenntnisse zur Nutzung von Versionskontrolle ist in der IT nahezu
 unumgänglich. Nicht nur Software-Entwickler benötigen Versionskontrolle,
@@ -134,7 +134,7 @@ Linux und Steuerrecht – wie offen ist das deutsche Steuerrecht {#steuerrecht}
 Mit Snapcraft, LXD und CI zum portablen Release {#snapcraft}
 -----------------------------------------------
 
-![Christian Dywan]({filename}/files/webform/sonnenbrille.jpg){width="150"}
+![Christian Dywan]({static}/files/webform/sonnenbrille.jpg){width="150"}
 
 Kleine Einführung in Snapcraft, ein Tool zum Paketieren von Software für Linux: was und wozu ist es eigentlich gut? Wie baue ich einen Snap für mein Projekt? Neue Funktionen: Cross-Compiling für andere Architekturen leicht gemacht. Snaps im LXD-Container bauen. CI mit GitHub und Launchpad einrichten um automatisch einen neuen Snap im Store zu veröffentlichen.
 
@@ -167,7 +167,7 @@ covered by the talk.
 Nicht alltägliche Git-Funktionen {#gitfunktionen}
 --------------------------------
 
-![Sujeevan Vijayakumaran]({filename}/files/webform/svij_face.jpg){width="150"}
+![Sujeevan Vijayakumaran]({static}/files/webform/svij_face.jpg){width="150"}
 
 Commiten, Pushen, Mergen kann jeder – aber was gibts darüber hinaus?
 
@@ -201,7 +201,7 @@ Tatort Ubuntu {#tatortubuntu}
 -------------
 
 ![Torsten
-Franz]({filename}/files/webform/torsten_franz_kopf.jpg){width="133"}
+Franz]({static}/files/webform/torsten_franz_kopf.jpg){width="133"}
 
 Mit Tatort Ubuntu wurde in Lüneburg eine neue Arbeit der Zusammenarbeit im Open Source Kontext erfunden. Jeden Sonntag um 20.15 Uhr gibt es diesen Tatort. Es wird sich um das Thema Ubuntu gekümmert. Einige kümmern sich um die Übersetzung von Texten während andere sich um den Tatort der Dokumentationen kümmern. Um 21.45 Uhr kommt schon der Abspann und wieder ist dann eine Folge vorbei. 
 Wie diese Folgen funktionieren und wie das Konzept aussieht, stellt Torsten in diesen Vortrag vor und möchte mit den Anwesenden diskutieren, was daran verbessert werden kann, wo die momentanen Probleme liegen und wie andere in ihrer Stadt eventuell auch einen Tatort auf die Beine stellen können.
@@ -222,7 +222,7 @@ Ubucon – wie geht es weiter? {#ubuconweiter}
 ----------------------------
 
 ![Torsten
-Franz]({filename}/files/webform/torsten_franz_kopf.jpg){width="133"}
+Franz]({static}/files/webform/torsten_franz_kopf.jpg){width="133"}
 
 Die Ubucon findet einmal in Jahr an immer wieder anderen Standorten statt. Torsten wird in dieser Diskussion über Nettigkeiten und Probleme bei der Ubucon sprechen und zu schauen, wie es mit der Veranstaltung weitergehen kann. Für nächstes Jahr wird noch wieder ein Organisationsteam gesucht und auch wieder ein Veranstaltungsort. Dies kann in einer neuen Ubucon Stadt sein, aber kann natürlich auch in einer Stadt sein, in der die Ubucon schon einmal stattgefunden hat.
 
@@ -279,7 +279,7 @@ of LimeSurvey.
 Webseiten mit HTTPS bereitstellen und mit HSTS und HPKP sichern {#hstshpkp}
 ---------------------------------------------------------------
 
-![Jörg Kastning]({filename}/files/webform/jk_profil_uni.jpg){width="133"}
+![Jörg Kastning]({static}/files/webform/jk_profil_uni.jpg){width="133"}
  
 Heutzutage werden immer mehr Kommunikationsverbindungen im Internet mit
 TLS/SSL-Verschlüsselung geschützt. Die Verschlüsselung hilft, die

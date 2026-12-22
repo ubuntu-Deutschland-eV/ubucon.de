@@ -24,5 +24,5 @@ Hier zur Vorschau das A4-Poster (für die große Version auf das Bild
 klicken):
 
 [![Ubucon 2013
-Poster]({filename}/files/ubucon_2013_plakat_A4.png){width="250"}]({filename}/files/ubucon_2013_plakat_A4.png)
+Poster]({static}/files/ubucon_2013_plakat_A4.png){width="250"}]({static}/files/ubucon_2013_plakat_A4.png)
 

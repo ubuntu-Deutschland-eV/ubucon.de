@@ -4,7 +4,7 @@ Author: Sujeevan
 Slug: announcing-ubucontest-2015
 Lang: en
 
-![]({filename}/files/ubucontest.png){width="700"}  
+![]({static}/files/ubucontest.png){width="700"}  
 
 Canonical Ltd., the Ubucon Germany 2015 team, and the UbuContest 2015
 team, are happy to announce the first UbuContest today! We are excited

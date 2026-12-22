@@ -81,7 +81,7 @@ GAMBAS-Programme vorgestellt und zum Teil mit den Teilnehmern in der IDE
 entwickelt, welche die wichtigsten Komponenten und Klassen der Sprache
 GAMBAS nutzen.
 
-![Hans Lehmann]({filename}/files/hans_lehmann.png){width="139px"
+![Hans Lehmann]({static}/files/hans_lehmann.png){width="139px"
 height="185px"}
 
 ### Über den Referenten

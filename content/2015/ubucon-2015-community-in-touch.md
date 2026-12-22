@@ -3,7 +3,7 @@ Date: 2015-05-24 14:52
 Author: toddy
 Slug: ubucon-2015-community-in-touch
 
-![]({filename}/files/hwtk.jpg){width="200"}
+![]({static}/files/hwtk.jpg){width="200"}
 
 
 Vor wenigen Wochen haben wir gefragt, ob Ihr an einer [virtuellen

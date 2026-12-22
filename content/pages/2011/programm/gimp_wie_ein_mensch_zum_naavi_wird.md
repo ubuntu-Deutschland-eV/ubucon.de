@@ -68,7 +68,7 @@ Laptop mit GIMP (Version 2.6.11)
 </td>
 </tr>
 </table>
-![Avatar]({filename}/files/avatar.png){width="139"}
+![Avatar]({static}/files/avatar.png){width="139"}
 
 ### Inhalt
 
@@ -80,7 +80,7 @@ Avatar-Wallpaper mit nach Hause nehmen.
 Zum Mitmachen benötigt man einen Laptop mit funktionsfähiger, aktueller
 GIMP-Version (2.6.11).
 
-![Sirko Kemter]({filename}/files/sirko.png){width="139"}
+![Sirko Kemter]({static}/files/sirko.png){width="139"}
 
 ### Über den Referenten
 

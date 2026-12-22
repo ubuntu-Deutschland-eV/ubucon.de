@@ -33,7 +33,7 @@ Vorort-Anmeldung für 15 Euro.
 
 
 [Download als
-PDF]({filename}/files/ubucon2014_programm_0.pdf)
+PDF]({static}/files/ubucon2014_programm_0.pdf)
 (Stand: 09.09.14, 20:45 Uhr)
 
 

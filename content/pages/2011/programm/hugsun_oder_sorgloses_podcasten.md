@@ -125,7 +125,7 @@ starteten.
 -   [Sebastian Meyer bei
     Google+](https://plus.google.com/103422154498784709654)
 -   [Download der
-    Präsentation]({filename}/files/Hugsun_oder_sorgloses_Podcasten.pdf)
+    Präsentation]({static}/files/Hugsun_oder_sorgloses_Podcasten.pdf)
     (pdf)
 
 
