@@ -7,14 +7,14 @@ on: [push, pull_request]
 
 env:
   BRANCH_TO_DEPLOY: "master"
-  PYTHON_TO_DEPLOY: "3.9"
+  PYTHON_TO_DEPLOY: "3.14"
 
 jobs:
   build:
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        python-version: ["3.9"]
+        python-version: ["3.14"]
       fail-fast: false
 
     steps:
