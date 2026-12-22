@@ -2,6 +2,10 @@ Page Hierarchy
 ==============
 *Author: Ahmad Khayyat (<akhayyat@gmail.com>)*
 
+Source:
+https://github.com/getpelican-plugins/pelican-page-hierarchy
+Commit f11b533
+
 A [Pelican][1] plugin that creates a URL hierarchy for pages that
 matches the filesystem hierarchy of their sources. For example, the
 following filesystem structure for page sources will result in the
