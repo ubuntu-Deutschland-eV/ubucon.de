@@ -1,0 +1,5 @@
+pelican[markdown]
+pelican-minify>=2.0.0
+pelican-sitemap
+pelican-webassets
+cssutils>=2.11.1

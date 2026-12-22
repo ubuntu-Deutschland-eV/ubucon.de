@@ -13,7 +13,4 @@ from pelicanconf import *
 SITEURL = 'https://ubucon.de/'
 RELATIVE_URLS = False
 
-PLUGINS += [ 'minify',
-             'gzip_cache']
-
 DELETE_OUTPUT_DIRECTORY = True

@@ -1,6 +1,5 @@
 #!/usr/bin/env python
-# -*- coding: utf-8 -*- #
-from __future__ import unicode_literals
+
 from datetime import date
 
 AUTHOR = 'Ubucon Team'
@@ -42,9 +41,8 @@ REVERSE_CATEGORY_ORDER = True
 
 PLUGIN_PATHS = ['plugins']
 PLUGINS = [
-#            'autopages', # , currently wont work with pelican-page-hierarchy
             'pelican-page-hierarchy',
-            'assets',
+            'webassets',
             'sitemap',
           ]
 
@@ -55,7 +53,7 @@ PATH_METADATA = 'pages/(?P<path>.*)\..*'
 #CATEGORY_PAGE_PATH = 'content/category_descriptions'
 #ARTICLE_EXCLUDES = PAGE_EXCLUDES = ['category_descriptions']
 
-ASSET_SOURCE_PATHS = [
+WEBASSETS_SOURCE_PATHS = [
     'vendor',
 ]
 
